@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-    hannel>
+<rss version="2.0"
+     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+  <channel>
         <title>Japam - The Spiritual Companion</title>
         <link>https://japam.app</link>
         <description>Latest updates for Japam app</description>
@@ -9,15 +12,7 @@
         <!-- Latest version - ALWAYS keep this at the top -->
         <item>
             <title>Version 1.0.3</title>
-            <description>
-                <![CDATA[
-                    <ul>
-                        <li>Enhanced meditation session booking</li>
-                        <li>Improved wallet system performance</li>
-                        <li>Bug fixes and stability improvements</li>
-                    </ul>
-                ]]>
-            </description>
+            <sparkle:releaseNotesLink>https://japam.app/release-notes/1.0.3</sparkle:releaseNotesLink>
             <pubDate>Wed, 11 Dec 2025 16:00:00 +0530</pubDate>
             
             <!-- Android enclosure -->
